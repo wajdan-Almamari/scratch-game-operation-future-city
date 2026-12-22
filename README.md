@@ -1,14 +1,28 @@
 # Operation Future City 🎮
 
-An interactive three-level adventure game developed using Scratch 3.0, featuring exciting missions, puzzles, and boss battles.
+An interactive three-level adventure game developed using Scratch 3.0.
 
-## How to Play
+## Play Online
 
-1. Download the HTML file from this repository.
-2. Open it in your web browser.
-3. Enjoy the game!
+[🎮 Play Operation Future City](https://wajdan-almamari.github.io/scratch-game-operation-future-city/)
 
-No installation required.
+No download or installation required.
+
+## Game Features
+
+- Three interactive levels
+- Three difficulty settings
+- Mathematical puzzles
+- Boss battle
+- Pause, resume, and retry system
+- Robot Lab
+- Top Five leaderboard
+
+## Technologies
+
+- Scratch 3.0
+- TurboWarp Packager
+- GitHub Pages
 
 ## Developer
 
