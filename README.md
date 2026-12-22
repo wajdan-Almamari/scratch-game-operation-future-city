@@ -8,20 +8,23 @@ The player's mission is to restore power and save the city by completing three d
 
 [**Play Operation Future City**](https://wajdan-almamari.github.io/scratch-game-operation-future-city/)
 
-[![Operation Future City](game-preview.png)](https://wajdan-almamari.github.io/scratch-game-operation-future-city/)
+<p align="center">
+  <a href="https://wajdan-almamari.github.io/scratch-game-operation-future-city/">
+    <img src="game-preview.png" width="600" alt="Operation Future City">
+  </a>
+</p>
 
 No download or installation required.
 
 ## Game Levels
 
 - **Level 1 – Energy Recovery:** Collect ten energy cells before the time runs out.
-- **Level 2 – Security Zone:** Collect three access cards, avoid enemies, and solve a mathematical puzzle.
-- **Level 3 – Reactor Rescue:** Defeat the boss and activate the reactor to save the city.
+- **Level 2 – Security Zone:** Collect access cards, avoid enemies, and solve a mathematical puzzle.
+- **Level 3 – Reactor Rescue:** Defeat the boss and activate the reactor.
 
 ## Game Features
 
 - Three difficulty settings: Easy, Normal, and Hard
-- Interactive missions
 - Mystery boxes and power-ups
 - Mathematical puzzles
 - Boss battle
@@ -32,9 +35,9 @@ No download or installation required.
 
 ## Game Controls
 
-- Arrow keys: Move the player
-- Mouse: Interact, aim, and shoot
-- P key: Pause or resume the game
+- **Arrow keys:** Move the player
+- **Mouse:** Interact, aim, and shoot
+- **P key:** Pause or resume the game
 
 ## Programming Concepts
 
