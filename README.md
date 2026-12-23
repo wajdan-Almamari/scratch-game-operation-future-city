@@ -52,6 +52,7 @@ No download or installation required.
 
 ## Documentation
 
+- [Game Mind Map](Operation_Future_City_Mind_Map.pdf)
 - [Player Guide](01_Player_Guide.pdf)
 - [Architecture Diagram](02_Architecture_Diagram.pdf)
 - [Scratch Project](OperationFutureCity.sb3)
